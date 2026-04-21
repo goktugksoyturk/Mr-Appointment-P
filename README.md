@@ -26,8 +26,8 @@ Become the infrastructure layer for all appointment-based healthcare services.
 
 🛠️ Tech Stack
 Backend: FastAPI (Python)
-Frontend: (add your framework — e.g. React / Next.js)
-Database: (PostgreSQL / etc.)
+Frontend: React / Next.js
+Database: PostgreSQL
 Auth: JWT-based authentication
 WhatsApp Automated Messages: Kapso
 
