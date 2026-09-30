@@ -1,6 +1,4 @@
-Mr Appointment
-
-AI-powered appointment infrastructure for dental clinics.
+Mr Appointment is an appointment infrastructure for dental clinics.
 
 Mr Appointment helps clinics automate scheduling, reduce no-shows, and improve patient experience through a simple, chat-based booking system and a real-time dashboard.
 
@@ -10,18 +8,17 @@ Most dental clinics still rely on manual booking, fragmented tools, or outdated 
 
 Mr Appointment replaces that with a fast, modern system where:
 
-Patients book and manage appointments through chat
+Patients book and manage appointments through chat via WhatsApp flows and to be specific via Caps
 Clinics control schedules from a single dashboard
 Reminders and workflows are automated
 ✨ Features
 Smart Scheduling — Prevents conflicts and double bookings
-AI Chat Assistant — Book, reschedule, or cancel via conversation
+Automated Chat Assistant — Book, reschedule, or cancel via conversation
 Automated Reminders — Reduce no-shows with notifications
 Dashboard — Manage availability, appointments, and patients
 Authentication — Secure patient sessions
 
 🧠 Vision
-We’re starting with dental clinics, but the goal is bigger:
 Become the infrastructure layer for all appointment-based healthcare services.
 
 🛠️ Tech Stack
